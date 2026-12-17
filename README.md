@@ -8,9 +8,8 @@ Hi, this is my first project! Hope you like it—the inputs are easy.
 
 Any error, notify me. Thanks!
 
-this zip contains:
-
-Portal Widget.exe
-portal_logo.ico
-README.txt
-README ESP.txt
+## This ZIP contains
+- `Portal Widget.exe`
+- `portal_logo.ico`
+- `README.txt`
+- `README ESP.txt`
