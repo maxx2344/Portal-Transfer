@@ -1,13 +1,16 @@
-Hi this is my first proyect hope you like it the inputs are easy
+# Portal Widget
 
+Hi, this is my first project! Hope you like it—the inputs are easy.
 
-¨Controls
+## Controls
+- **Put portal A:** `F8` *(blue portal)*
+- **Put portal B:** `F9` *(orange portal)*
 
+Any error, notify me. Thanks!
 
-Put portal A: F8 *blue portal
+this zip contains:
 
-Put portal B: F9 *orange portal
-
-
-Any error notify me thanks.
-
+Portal Widget.exe
+portal_logo.ico
+README.txt
+README ESP.txt
